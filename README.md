@@ -48,10 +48,11 @@ The plugin list is generated automatically from [this file](https://github.com/s
 - [Goals Vision Board](https://github.com/CuriousChipmunk/vision-board-super-productivity) - A customizable two-page visual board for long-term goals, reminders, notes, images, tags, checklists, and metrics.
 - [sync.md Multi](https://codeberg.org/fpindado/sync-md-multi) - Sync multiple SuperProductivity projects with their own markdown files (bidirectional).
 - [JSON to Tasks](https://github.com/nekoritsme/superproductivity-fromjson-totasks) - Create tasks and subtasks from pasted JSON, with project/tag resolution and optional creation of missing projects and tags.
-- [Joplin Notes Sync](https://github.com/BigWebstas/SuperProd-Joplin-Sync) - One-way sync of project notes (and optional two-way task notes) to Joplin notebooks. Desktop only.
+- [Joplin Notes Sync](https://github.com/BigWebstas/SuperProd-Joplin-Sync) - Sync project notes, task notes, tags, due dates and done state into Joplin notebooks via Joplin's Web Clipper API. Desktop only.
 - [Bulk Add Tasks](https://github.com/InitialCrow/bulk-add-tasks-plugin) - Bulk-create Super Productivity tasks from pasted text, with project headings, subtasks, existing tags, notes and preview validation.
 - [Caffeine Tracker](https://github.com/BigWebstas/sp-caffiene-tracker) - Track caffeine intake and correlate it with task completions, focus, and habits in Super Productivity.
 - [YouGile Integration (SuperGile)](https://github.com/SileboxUnderfined/SuperGile) - Two-way sync of YouGile tasks assigned to you: done state, title, deadline, time estimate and time spent.
+- [Dynamic Time Board](https://github.com/DT-2017/super-productivity-dynamic-time-board) - A bilingual rolling task board with schedule-first grouping, deadline fallback, and configurable deadline alerts.
 - [monday.com Issue Provider](https://github.com/Zoriot/sp-monday) - Search, import, and sync monday.com board items as Super Productivity tasks, including status/done detection and item updates as comments.
 - [Timesheet](https://github.com/AshrafByte/sp-timesheet) - Weekly timesheet and charts of your tracked time: days by project, a 12-week trend, daily targets, manual entries, CSV export, and hours kept after a task is deleted.
 - [Daily Quest](https://github.com/super-productivity/ridonculous/tree/main/plugins/daily-quest) - Experimental: an adventure map from a buff to your boss task to a recovery break, with the boss's subtasks as steps along the trail.
@@ -60,6 +61,7 @@ The plugin list is generated automatically from [this file](https://github.com/s
 - [Desk Pet](https://github.com/super-productivity/ridonculous/tree/main/plugins/desk-pet) - Experimental: Mochi, a rice cake on every page, fed by finished tasks and grumpy about overdue ones. Uses an unofficial hack that a future app update could break; requires Super Productivity 20.0.0.
 - [Deadlines](https://github.com/Jontata/deadlines-plugin) - List, Calendar, and Timeline views for deadlines and fixed dates in Super Productivity.
 - [Gamify](https://github.com/ptrckmgl/sp-gamify) - Earn XP and levels for tasks and habits, keep daily-goal and habit streaks, and lose XP for overdue tasks and missed habits.
+- [Liquid Glass UI](https://github.com/nkte-X/sp-liquid-glass-ui) - Liquid Glass look in light and dark mode for Mac, iPhone and more: bundled theme, wallpapers, accent colour, floating tab bar and scroll edge effect. Requires Super Productivity 20.0.0.
 
 
 ## Articles & Reviews
