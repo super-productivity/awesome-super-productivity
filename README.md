@@ -63,6 +63,7 @@ The plugin list is generated automatically from [this file](https://github.com/s
 - [Gamify](https://github.com/ptrckmgl/sp-gamify) - Earn XP and levels for tasks and habits, keep daily-goal and habit streaks, and lose XP for overdue tasks and missed habits.
 - [Liquid Glass UI](https://github.com/nkte-X/sp-liquid-glass-ui) - Liquid Glass look in light and dark mode for Mac, iPhone and more: bundled theme, wallpapers, accent colour, floating tab bar and scroll edge effect. Requires Super Productivity 20.0.0.
 - [Daily Report / Reporte diario](https://github.com/fast089609/sp-plugin-reporte-diario) - Full-screen daily report of the tasks and subtasks you finished that day (archived ones too), with notes and time tracked. Copy it keeping the structure: formatted for Word, Docs, Teams or email, or as Markdown. English and Spanish. Requires Super Productivity 20.3.0.
+- [Vikunja Integration](https://github.com/abhilesh/sp-vikunja) - Two-way sync of title, description, completion and due date; pulls Vikunja projects, subtasks and labels. Requires Vikunja 2.4.0+.
 
 
 ## Articles & Reviews
