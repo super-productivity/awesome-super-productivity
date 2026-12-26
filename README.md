@@ -100,6 +100,8 @@ The plugin list is generated automatically from [this file](https://github.com/s
 - [FlowTask for Super Productivity](https://github.com/giba0/obisidan-flowtask-sp) - Obsidian plugin that sends checkbox tasks to Super Productivity and syncs completion both ways, with quick capture, a sidebar task panel and time tracking, via the Local REST API.
 - [Web Clipper for Super Productivity](https://github.com/sravan-kb/super-productivity-browser-extension) - Chrome and Firefox extension that clips the current tab (title and link) or selected text into Super Productivity as a task via the Local REST API.
 - [SP Quick Add](https://github.com/thewatchacker/sp-quick-add) - Unofficial Android companion that adds a task to the Inbox (or a chosen project) by voice or typing, from a Quick Settings tile, a 1x1 home-screen widget or launcher shortcuts, via the URL scheme. No network permission and no third-party libraries.
+- [Omarchy Themes](https://github.com/popovoleksandr/omarchy-superproductivity-theme) - Two installable themes, Omarchy and Omarchy Minimal, that take their colors from the current theme of the Omarchy Linux desktop and change with it, without a restart. Desktop app only.
+
 ## Community
 
 - [GitHub Discussions](https://github.com/johannesjo/super-productivity/discussions) - Ask questions and share ideas.
