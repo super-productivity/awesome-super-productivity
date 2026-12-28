@@ -38,6 +38,8 @@ The plugin list is generated automatically from [this file](https://github.com/s
 - [Obsidian Integration](https://codeberg.org/sinenomine/sp-obsidian/) - Provides 2-way sync between SP tasks and Obsidian tasks.
 - [Super Productivity MCP](https://github.com/b0x42/Super-Productivity-MCP) - Feature-rich MCP server with 19 tools covering full task CRUD, time tracking summaries, project/tag management, and notifications.
 - [Dashboard](https://github.com/ahanel13/sp-dashboard) - Time tracked, completed, overdue and late tasks, broken down by day, project and tag over any date range, plus a heatmap of your activity and habits. Share or print any view. English, Spanish and Simplified Chinese.
+- [Done Calendar](https://github.com/riverandeye/super-productivity-daily-report) - A monthly calendar of the tasks and subtasks you checked off each day, plus what is planned. Click a day to see the list and check off planned items. English and Korean. Requires Super Productivity 20.0.0.
+- [Goal Dashboard](https://github.com/riverandeye/super-productivity-dashboard) - Goal progress for each project with completion rings, days of effort, pace against plan, a burndown chart and a check-in heatmap. It can replace Today as the home screen, and you can check off today's planned items there. English and Korean. Requires Super Productivity 20.0.0.
 - [Invoicer](https://github.com/1jamesthompson1/sp-invoicer) - Generate client invoices from tracked time in Super Productivity, with flexible billing periods, itemization levels, and PDF export.
 - [StudyForge Leaderboard](https://github.com/dhananajay-030/studyforge-plugin) - Syncs your daily study time from Super Productivity to the StudyForge leaderboard. Compete with friends, track streaks, and join 7-day study war challenges.
 - [Print Tasks](https://codeberg.org/sinenomine/sp-task-print) - Want to go offline but take Super Productivity with you? This plugin provides print layouts for Today, All Tasks, All Projects, by Tag etc.
@@ -63,8 +65,11 @@ The plugin list is generated automatically from [this file](https://github.com/s
 - [Deadlines](https://github.com/Jontata/deadlines-plugin) - List, Calendar, and Timeline views for deadlines and fixed dates in Super Productivity.
 - [Gamify](https://github.com/ptrckmgl/sp-gamify) - Earn XP and levels for tasks and habits, keep daily-goal and habit streaks, and lose XP for overdue tasks and missed habits.
 - [Liquid Glass UI](https://github.com/nkte-X/sp-liquid-glass-ui) - Liquid Glass look in light and dark mode for Mac, iPhone and more: bundled theme, wallpapers, accent colour, floating tab bar and scroll edge effect. Requires Super Productivity 20.0.0.
+- [Central Mission](https://github.com/conradomr/central-mission) - Keeps one long-term mission in view in Super Productivity, with real subtasks and a minimal history.
 - [Daily Report / Reporte diario](https://github.com/fast089609/sp-plugin-reporte-diario) - Full-screen daily report of the tasks and subtasks you finished that day (archived ones too), with notes and time tracked. Copy it keeping the structure: formatted for Word, Docs, Teams or email, or as Markdown. English and Spanish. Requires Super Productivity 20.3.0.
 - [Vikunja Integration](https://github.com/abhilesh/sp-vikunja) - Two-way sync of title, description, completion and due date; pulls Vikunja projects, subtasks and labels. Requires Vikunja 2.4.0+.
+- [Todoist Sync](https://github.com/leibert/superTodoist) - Two-way sync of tasks, projects and tags between Super Productivity and Todoist, including due dates, notes and completions; requires Super Productivity 20.0.0.
+- [Medication Log](https://github.com/germanfly5/medication-log) - Log medication intakes and notes, compare weekly and monthly totals, and track tablet stock.
 
 
 ## Articles & Reviews
