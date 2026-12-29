@@ -70,6 +70,7 @@ The plugin list is generated automatically from [this file](https://github.com/s
 - [Vikunja Integration](https://github.com/abhilesh/sp-vikunja) - Two-way sync of title, description, completion and due date; pulls Vikunja projects, subtasks and labels. Requires Vikunja 2.4.0+.
 - [Todoist Sync](https://github.com/leibert/superTodoist) - Two-way sync of tasks, projects and tags between Super Productivity and Todoist, including due dates, notes and completions; requires Super Productivity 20.0.0.
 - [Medication Log](https://github.com/germanfly5/medication-log) - Log medication intakes and notes, compare weekly and monthly totals, and track tablet stock.
+- [Focus Stats](https://github.com/mahdifn13/focus-stats) - Glass-style stats dashboard: period comparison, growth trend, records, punchcard, habits, and a task breakdown by project or tag.
 
 
 ## Articles & Reviews
