@@ -28,6 +28,7 @@ Super Productivity is a free, open-source to-do list app with integrated timebox
 The plugin list is generated automatically from [this file](https://github.com/super-productivity/super-productivity/blob/master/src/assets/community-plugins.json)
 
 - [Task Colors](https://github.com/Zombiehamser/sp-task-color-plugin) - Choose colors for tasks and subtasks, or apply them automatically by priority. Includes a configurable palette, bulk application and recovery; requires Super Productivity 19.3.1.
+- [Completed Tasks Report](https://github.com/Zombiehamser/sp-completed-tasks-report-plugin) - Review completed and archived tasks by project and completion day. Preview the report in Super Productivity and save it as HTML or PDF.
 - [Markdown Notes](https://github.com/Zoriot/sp-markdown-notes) - Read-only viewer for Markdown and Obsidian notes from a local folder, grouped by directory and rendered in a side panel.
 - [Date Range Reporter Plugin](https://github.com/dougcooper/sp-reporter) - Generates reports of completed tasks and tasks with work logs within a specified date range.
 - [Archived Tasks Viewer](https://github.com/baiyina/Archived-Tasks-Viewer) - Read-only viewer to browse archived tasks with grouping, filtering, subtasks preview, and theme toggle.
@@ -71,6 +72,7 @@ The plugin list is generated automatically from [this file](https://github.com/s
 - [Todoist Sync](https://github.com/leibert/superTodoist) - Two-way sync of tasks, projects and tags between Super Productivity and Todoist, including due dates, notes and completions; requires Super Productivity 20.0.0.
 - [Medication Log](https://github.com/germanfly5/medication-log) - Log medication intakes and notes, compare weekly and monthly totals, and track tablet stock.
 - [Focus Stats](https://github.com/mahdifn13/focus-stats) - Glass-style stats dashboard: period comparison, growth trend, records, punchcard, habits, and a task breakdown by project or tag.
+- [Study Courses & Timetable](https://github.com/Khk-NL/sp-study-courses) - A semester-aware student timetable and planning plugin for Super Productivity, with course imports, assignments, task sync, and calendar export.
 
 
 ## Articles & Reviews
