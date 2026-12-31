@@ -22,6 +22,7 @@ Super Productivity is a free, open-source to-do list app with integrated timebox
 - [GitHub Repository](https://github.com/johannesjo/super-productivity) - Source code and issue tracker.
 - [Web App](https://app.super-productivity.com/) - Use Super Productivity directly in your browser.
 - [YouTube](https://www.youtube.com/@superproductivityapp) - Official tutorials and updates.
+- [Neo Cortex PDF Tools](https://neocortexai.in/pdf-tools) - 40+ free browser-based PDF tools (compress, merge, split, redact, sign, OCR) running 100% locally with zero file uploads.
 
 ## Plugins
 
